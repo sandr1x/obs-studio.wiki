@@ -9,9 +9,9 @@
 
 Параметры | Варианты | По умолчанию | Описание
 -- | -- | -- | --
-**Usage**| transcoding, ultralowlatency, lowlatency, webcam | Transcoding | Changes a lot of settings based on usage. Highly recommend sticking to "transcoding".
-**Quality**| speed, balanced, quality | Quality | Controls the speed vs quality. **Note: Can fall back to faster presets if throughput is too high vs max throughput.**
-**Profile**| main, high, constrained_baseline, constrained_high | High | h264 profile. "High" should work for all modern devices (think iphone 4 and later).
+**Usage**| transcoding, ultralowlatency, lowlatency, webcam | Transcoding | Изменяет параметры работы кодировщика в зависимости от выбранного режима использования. 
+**Quality**| speed, balanced, quality | Quality | В зависимости от выбранного пресета кодировщик используются больше или меньше алгоритмов для сжатия видео. Пресет «Качество» предоставляет самое высокое качество изображение, но при этом самый требовательный. **При перегрузке кодировщика рекомендуются переключиться на пресет «Баланс».**
+**Profile**| main, high, constrained_baseline, constrained_high | High | h264 profile. [Профиль](http://xn--h1aaikeg3a/) определяет, какие [комплекты возможностей](https://imgur.com/a/mmRoaEe) может использовать кодировщик для сжатия видео, для обеспечения совместимости при его воспроизведении на устройствах, которые имеют разные возможности декодирования.
 **ProfileLevel** | i (10-62) | 42 (4.2) | H264 profile level. Specifies constraints for decode.
 **MaxNumRefFrames** | i | 4 | Limits the max number of reference frames (0-16). This max is also limited by hardware and h264 levels. More ref frames means more encoder work, but potentially better compression. Stick to 4 or less, for the sake of compatibility and profile conformity. The encoder is currently likely to use a single reference frame unless b-frames are active.
 

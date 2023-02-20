@@ -1,13 +1,13 @@
-**i = int (whole number),**
-**b = boolean (true/false)**
+**i = значение (целое число),**
+**b = логическое значение (true/false)**
 
-Parameters and options are written as such:
+Параметры и опции указываются так:
 
 `Usage=transcoding Quality=speed`
 
 ## General
 
-Parameter | Options | Default | Explanation
+Параметры | Варианты | По умолчанию | Описание
 -- | -- | -- | --
 **Usage**| transcoding, ultralowlatency, lowlatency, webcam | Transcoding | Changes a lot of settings based on usage. Highly recommend sticking to "transcoding".
 **Quality**| speed, balanced, quality | Quality | Controls the speed vs quality. **Note: Can fall back to faster presets if throughput is too high vs max throughput.**
